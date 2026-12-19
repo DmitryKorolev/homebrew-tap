@@ -43,8 +43,8 @@ class Tl < Formula
   # not, the spec still resolves, Homebrew downloads a few hundred bytes, and
   # `install` refuses with an explanation naming the tier — a message instead of
   # a crash report.
-  url "https://github.com/DmitryKorolev/tl/releases/download/v0.2.0/SHA256SUMS"
-  sha256 "4ab304b4a590a9077cfc70dfc24333395c3403cd7be46f26e036db0fbed918fe"
+  url "https://github.com/DmitryKorolev/tl/releases/download/v0.2.1/SHA256SUMS"
+  sha256 "45f6dd3c829b29421c68d10db75dad116c45ba0a19313c426b167aac3e8ecb76"
   license "Apache-2.0"
 
   depends_on "cosign"
@@ -76,23 +76,23 @@ class Tl < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/DmitryKorolev/tl/releases/download/v0.2.0/#{ASSET_PREFIX}darwin-arm64"
-      sha256 "23d6b085a584e80684f77436bae6cd966f12f71871e9027833ab58403da71126"
+      url "https://github.com/DmitryKorolev/tl/releases/download/v0.2.1/#{ASSET_PREFIX}darwin-arm64"
+      sha256 "d90702a3d3c6228fecb16112afda7c3c04809b1890c8af2d51c6311af673856c"
     end
     on_intel do
-      url "https://github.com/DmitryKorolev/tl/releases/download/v0.2.0/#{ASSET_PREFIX}darwin-x64"
-      sha256 "e30adc2f9a885472ac316d0cdb866f977f27199708f3fca3e423cd0bdd7dc6d5"
+      url "https://github.com/DmitryKorolev/tl/releases/download/v0.2.1/#{ASSET_PREFIX}darwin-x64"
+      sha256 "6953ec75d3c08729798239898337db03e8238c0279df0d1ec90785a913beffa5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/DmitryKorolev/tl/releases/download/v0.2.0/#{ASSET_PREFIX}linux-arm64"
-      sha256 "a4c16041a40bae40ebb0f4f45db0206a2e9602c5cc574fe161b374d1b05bf251"
+      url "https://github.com/DmitryKorolev/tl/releases/download/v0.2.1/#{ASSET_PREFIX}linux-arm64"
+      sha256 "f50cd7c432cfad45f7d2b4ca70feb0ec75a26901d3cbae230284571e54ad16d4"
     end
     on_intel do
-      url "https://github.com/DmitryKorolev/tl/releases/download/v0.2.0/#{ASSET_PREFIX}linux-x64"
-      sha256 "4a9c4be160e54ec19a041464ea06f62b0a189f0793970f61fa094a1b1fe85f63"
+      url "https://github.com/DmitryKorolev/tl/releases/download/v0.2.1/#{ASSET_PREFIX}linux-x64"
+      sha256 "18de8d1192fa63722e2cc69ec7dc155b721560b11a4c7f063c6c7d9e854148d5"
     end
   end
 
